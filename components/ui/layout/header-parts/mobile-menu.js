@@ -61,6 +61,7 @@ export default function MobileMenu({ isOpen, onClose }) {
         }))
       ],
     },
+    { href: "/insights/", label: "Insights", fullPage: true },
     { href: "/careers", label: "Careers" },
     { href: "/about", label: "About" },
     { href: "/contact", label: "Contact" },
@@ -84,7 +85,11 @@ export default function MobileMenu({ isOpen, onClose }) {
 
                 <div className={`${styles.navItem} ${link.class ? styles[link.class] : ""}`} key={index} >
 
-                  <Link href={link.href} className={`${styles.navLink} ${link.sublinks ? styles.hasSubMenu : ""}`} onClick={link.sublinks ? (e) => { e.preventDefault(); toggleSubMenu(index); } : onClose} > {link.label} </Link>
+                  {link.fullPage ? (
+                    <a href={link.href} className={styles.navLink} onClick={onClose}>{link.label}</a>
+                  ) : (
+                    <Link href={link.href} className={`${styles.navLink} ${link.sublinks ? styles.hasSubMenu : ""}`} onClick={link.sublinks ? (e) => { e.preventDefault(); toggleSubMenu(index); } : onClose} > {link.label} </Link>
+                  )}
 
                   {link.sublinks && (
 

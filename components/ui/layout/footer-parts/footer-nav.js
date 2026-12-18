@@ -17,17 +17,23 @@ export default function FooterNav({
 
       {footerLinks.length > 0 && (
         <div className={styles.footerNav}>
-          {footerLinks.map((link) => (
-            <Link
-              key={link.id}
-              href={link.link}
-              className={styles.footerNavLink}
-              target={link.target || undefined}
-              rel={link.target === "_blank" ? "noopener noreferrer" : undefined}
-            >
-              {link.text}
-            </Link>
-          ))}
+          {footerLinks.map((link) =>
+            link.fullPage ? (
+              <a key={link.id} href={link.link} className={styles.footerNavLink}>
+                {link.text}
+              </a>
+            ) : (
+              <Link
+                key={link.id}
+                href={link.link}
+                className={styles.footerNavLink}
+                target={link.target || undefined}
+                rel={link.target === "_blank" ? "noopener noreferrer" : undefined}
+              >
+                {link.text}
+              </Link>
+            )
+          )}
         </div>
       )}
     </div>

@@ -39,6 +39,7 @@ export default function Header() {
                 { component: "FeatureMenu" }
             ]
         },
+        { href: "/insights/", label: "Insights", fullPage: true },
         { href: "/careers", label: "Careers" },
         { href: "/about", label: "About" },
         { href: "/contact", label: "Contact" },
@@ -143,6 +144,14 @@ export default function Header() {
                                     )}
 
                                 </>
+
+                            ) : link.fullPage ? (
+
+                                <a href={link.href} className={styles.navLink}>
+
+                                    {link.label}
+
+                                </a>
 
                             ) : (
 

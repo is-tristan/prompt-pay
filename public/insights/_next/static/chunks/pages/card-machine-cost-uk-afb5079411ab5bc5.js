@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[229],{4259:(_,n,u)=>{"use strict";u.r(n),u.d(n,{__N_SSG:()=>c,default:()=>r});var e=u(7876),s=u(5604),c=!0;function r(_){return(0,e.jsx)(s.A,{..._})}},6264:(_,n,u)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/card-machine-cost-uk",function(){return u(4259)}])}},_=>{_.O(0,[604,636,593,792],()=>_(_.s=6264)),_N_E=_.O()}]);

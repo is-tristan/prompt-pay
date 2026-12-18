@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[981],{874:(_,u,n)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/clover-vs-worldpay-uk",function(){return n(9143)}])},9143:(_,u,n)=>{"use strict";n.r(u),n.d(u,{__N_SSG:()=>s,default:()=>t});var e=n(7876),r=n(5604),s=!0;function t(_){return(0,e.jsx)(r.A,{..._})}}},_=>{_.O(0,[604,636,593,792],()=>_(_.s=874)),_N_E=_.O()}]);

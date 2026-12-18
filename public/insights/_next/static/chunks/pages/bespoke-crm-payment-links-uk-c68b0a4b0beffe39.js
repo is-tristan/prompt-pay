@@ -1,0 +1,1 @@
+(self.webpackChunk_N_E=self.webpackChunk_N_E||[]).push([[804],{5870:(_,e,n)=>{"use strict";n.r(e),n.d(e,{__N_SSG:()=>u,default:()=>k});var s=n(5604),u=!0;let k=s.A},7042:(_,e,n)=>{(window.__NEXT_P=window.__NEXT_P||[]).push(["/bespoke-crm-payment-links-uk",function(){return n(5870)}])}},_=>{_.O(0,[604,636,593,792],()=>_(_.s=7042)),_N_E=_.O()}]);
